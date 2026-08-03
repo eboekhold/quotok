@@ -6,8 +6,6 @@ Visit the root page `/` and navigate through the similar quotes to explore the a
 
 This API relies on both [DummyJSON](https://dummyjson.com) and [The Quotes Hub](https://thequoteshub.com) as sources of quotes.
 
-As of writing there is a copy running on https://quotok-production.up.railway.app/ .
-
 ## Dependencies
 
 - Ruby 3.4.7 (and Bundler)
